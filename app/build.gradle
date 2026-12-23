@@ -1,0 +1,20 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.catfight.gyrobridge'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.catfight.gyrobridge'
+        minSdk 23
+        targetSdk 28
+        versionCode 1
+        versionName '0.1-alpha'
+    }
+}
+
+dependencies {
+    implementation 'dev.rikka.shizuku:api:13.1.5'
+    implementation 'dev.rikka.shizuku:provider:13.1.5'
+    implementation 'org.java-websocket:Java-WebSocket:1.5.6'
+}
