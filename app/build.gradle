@@ -2,6 +2,10 @@ plugins { id 'com.android.application' }
 
 android {
     namespace 'com.catfight.gyrobridge'
+
+    buildFeatures {
+        aidl true
+    }
     compileSdk 35
 
     defaultConfig {
