@@ -6,5 +6,5 @@ interface IUserService {
     void start(IEventCallback callback) = 1;
     void stop() = 2;
     void destroy() = 16777114;
-    void exit() = 16777115;
+    void exit() = 3;
 }
